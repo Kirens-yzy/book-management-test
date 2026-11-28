@@ -25,7 +25,9 @@
 ├── postman_collection/      # Postman 导出接口集合
 ├── data/                    # yaml 测试数据，参数化读取
 ├── report/                  # Allure 测试报告
+├── .gitignore
 └── README.md
+└── app.py                   # Flask后端被测服务
 ```
 ## ✨ 项目亮点
 1. 使用Postman完成接口调试，提取token实现接口关联，覆盖正向、边界、异常入参场景
