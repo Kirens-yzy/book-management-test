@@ -14,6 +14,7 @@
 - 辅助：JMeter（简单接口并发验证）
 
 ## 📁 目录说明
+```
 ├── api_test/                # pytest 自动化脚本
 │   ├── conftest.py          # fixture：获取 token、数据库连接、数据清理
 │   ├── test_login.py        # 登录接口测试
@@ -25,7 +26,7 @@
 ├── data/                    # yaml 测试数据，参数化读取
 ├── report/                  # Allure 测试报告
 └── README.md
-
+```
 ## ✨ 项目亮点
 1. 使用Postman完成接口调试，提取token实现接口关联，覆盖正向、边界、异常入参场景
 2. Pytest自动化框架：参数化、前置后置、接口关联，接入pymysql做数据库断言，校验落库一致性
@@ -38,3 +39,4 @@
 pip install -r requirements.txt
 pytest ./api_test/ --alluredir=report
 allure serve report
+```
